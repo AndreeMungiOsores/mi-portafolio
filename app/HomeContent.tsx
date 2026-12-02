@@ -24,7 +24,7 @@ export function ServiceIcon({ index }: { index: number }) {
   );
 }
 
-const FEATURED = ["eurobraces-center", "routetrack", "qr-router"];
+const FEATURED = ["eurobraces-center", "routetrack", "erp-constructora"];
 const REELS = ["reel-0108", "reel-0118", "reel-0204"];
 
 export function HomeContent() {

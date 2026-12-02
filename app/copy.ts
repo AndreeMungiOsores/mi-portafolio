@@ -49,7 +49,7 @@ const ES = {
     lead: "Sistemas, automatizaciones y webs hechos a tu medida, para que tu empresa trabaje ordenada y se vea profesional.",
     seeCases: "Ver casos reales →",
     meta: [
-      { b: "9", s: "casos reales entregados" },
+      { b: "8", s: "casos reales entregados" },
       { b: "4", s: "servicios en un solo lugar" },
       { b: "Perú", s: "clientes locales y remotos" },
     ],
@@ -65,7 +65,7 @@ const ES = {
     casesIndex: "02 / CASOS REALES",
     casesH2: ["Ocho proyectos.", "Ocho problemas reales resueltos."],
     casesLead: "Cada caso combina criterio de producto, interfaz, arquitectura y ejecución.",
-    casesAll: "Ver los 9 casos →",
+    casesAll: "Ver los 8 casos →",
     videoIndex: "03 / VIDEO CON IA",
     videoH2Pre: "¿Quieres vender más con video sin gastar en rodajes? ",
     videoH2Em: "Creamos anuncios con IA.",
@@ -184,7 +184,7 @@ const ES = {
     proofs: [
       { slug: "clickenla-bio", title: "clickenla.bio", copy: "Producto completo con registro, editor visual, perfiles públicos y analítica por enlace." },
       { slug: "plazaderma", title: "PlazaDerma", copy: "SaaS de localizadores: panel de gestión, mapa público y widget embebible para cualquier marca." },
-      { slug: "qr-router", title: "QR Router", copy: "Herramienta con enlaces dinámicos, historial de destinos y conteo de visitas." },
+      { slug: "erp-constructora", title: "ERP Constructora", copy: "ERP a medida con compras, almacén, maquinaria, personal y obra conectados en un solo sistema." },
     ],
     faqIndex: "05 / PREGUNTAS",
     faqH2: "Lo que todos preguntan antes de empezar.",
@@ -336,7 +336,7 @@ const EN: Copy = {
     lead: "Systems, automations, and websites built around you, so your company runs in order and looks professional.",
     seeCases: "See real cases →",
     meta: [
-      { b: "9", s: "real cases delivered" },
+      { b: "8", s: "real cases delivered" },
       { b: "4", s: "services in one place" },
       { b: "Peru", s: "local and remote clients" },
     ],
@@ -352,7 +352,7 @@ const EN: Copy = {
     casesIndex: "02 / REAL CASES",
     casesH2: ["Eight projects.", "Eight real problems solved."],
     casesLead: "Each case combines product judgment, interface, architecture, and execution.",
-    casesAll: "See all 9 cases →",
+    casesAll: "See all 8 cases →",
     videoIndex: "03 / AI VIDEO",
     videoH2Pre: "Want to sell more with video without spending on shoots? ",
     videoH2Em: "We create ads with AI.",
@@ -471,7 +471,7 @@ const EN: Copy = {
     proofs: [
       { slug: "clickenla-bio", title: "clickenla.bio", copy: "A complete product with sign-up, visual editor, public profiles, and per-link analytics." },
       { slug: "plazaderma", title: "PlazaDerma", copy: "A locator SaaS: management panel, public map, and an embeddable widget for any brand." },
-      { slug: "qr-router", title: "QR Router", copy: "A tool with dynamic links, destination history, and visit counts." },
+      { slug: "erp-constructora", title: "ERP Constructora", copy: "A custom ERP with purchasing, warehouse, machinery, staff, and site works connected in one system." },
     ],
     faqIndex: "05 / QUESTIONS",
     faqH2: "What everyone asks before starting.",

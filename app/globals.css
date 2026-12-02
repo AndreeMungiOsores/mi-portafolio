@@ -220,9 +220,6 @@ h3 { font: 700 26px / 1.15 var(--ui); letter-spacing: -0.03em; }
 .reel-close { position: absolute; right: 22px; top: 22px; }
 
 /* casos */
-.filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 44px; }
-.filters .chip { font: 600 15px var(--ui); letter-spacing: 0; padding: 11px 22px; background: #fff; color: var(--tinta); }
-.filters .chip.on { background: var(--cobalto); color: #fff; border-color: var(--cobalto); }
 .cases-grid { margin-bottom: 100px; }
 .next9 { border: 2px dashed var(--cielo); background: rgba(232, 240, 255, 0.6); box-shadow: none; padding: 40px 34px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: 380px; align-items: flex-start; }
 .next9 > *:not(.cubo) { position: relative; }

@@ -258,42 +258,6 @@
     "category": "crm"
   },
   {
-    "title": "QR Router",
-    "eyebrow": "Herramienta · Growth operations",
-    "lead": "QR estáticos y dinámicos cuyo destino puede cambiar sin volver a imprimir.",
-    "image": "/projects/qr-router.webp",
-    "imageAlt": "Administrador de QR Router con creador, biblioteca, analítica y vista previa del código QR",
-    "order": 7,
-    "challenge": "Evitar que una campaña impresa quede obsoleta cuando cambia la URL de destino y, además, medir su uso.",
-    "solution": "Desarrollamos un administrador de enlaces con slugs persistentes, personalización del QR, historial de destinos, activación y conteo de visitas.",
-    "impact": "Los equipos actualizan campañas en segundos, conservan el mismo código físico y obtienen trazabilidad de escaneos.",
-    "stack": [
-      "Next.js 16",
-      "TypeScript",
-      "Prisma",
-      "PostgreSQL",
-      "Supabase",
-      "QR APIs"
-    ],
-    "en": {
-      "eyebrow": "Tool · Growth operations",
-      "lead": "Static and dynamic QR codes whose destination can change without reprinting.",
-      "impact": "Teams update campaigns in seconds, keep the same physical code, and get scan-level tracking.",
-      "stack": [
-        "Next.js 16",
-        "TypeScript",
-        "Prisma",
-        "PostgreSQL",
-        "Supabase",
-        "QR APIs"
-      ],
-      "challenge": "Keeping a printed campaign from going stale when the destination URL changes, while also measuring its use.",
-      "solution": "We developed a link manager with persistent slugs, QR customization, destination history, activation, and visit counts."
-    },
-    "slug": "qr-router",
-    "category": "producto"
-  },
-  {
     "title": "Rindegastos",
     "eyebrow": "Fintech interna · Operaciones",
     "lead": "Un centro de control para revisar, aprobar, exportar y desembolsar gastos empresariales.",
