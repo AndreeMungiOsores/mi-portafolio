@@ -216,7 +216,10 @@ const ES = {
     galleryLead: "Toca cualquier video para reproducirlo con sonido. Todo lo que ves aquí fue creado con herramientas de Inteligencia Artificial y edición profesional para marcas y campañas reales.",
     horizontalTitle: "Formato horizontal",
     horizontalCopy: "Spots para YouTube, pantallas en punto de venta y presentaciones.",
-    processIndex: "02 / CÓMO TRABAJAMOS",
+    anim2dIndex: "02 / ANIMACIÓN 2D",
+    anim2dH2: ["Otro estilo:", "animación 2D con Claude."],
+    anim2dLead: "Además del video con IA, hacemos piezas animadas en 2D y motion graphics, un formato que hoy está en tendencia: personajes ilustrados, textos que se mueven al ritmo de la voz y datos que se entienden en segundos. Hechas con Claude para explicar, contar historias y promocionar.",
+    processIndex: "03 / CÓMO TRABAJAMOS",
     processH2: ["De una idea a anuncios listos", "para pautar en 4 pasos."],
     steps: [
       { n: "01", title: "Brief y ángulo comercial", copy: "Definimos tu producto, a quién le vendes y la oferta que provocará el clic o la compra." },
@@ -503,7 +506,10 @@ const EN: Copy = {
     galleryLead: "Tap any video to play it with sound. Everything here was created with Artificial Intelligence tools and professional editing for real brands and campaigns.",
     horizontalTitle: "Horizontal format",
     horizontalCopy: "Spots for YouTube, in-store screens, and presentations.",
-    processIndex: "02 / HOW WE WORK",
+    anim2dIndex: "02 / 2D ANIMATION",
+    anim2dH2: ["Another style:", "2D animation with Claude."],
+    anim2dLead: "Besides AI video, we make 2D animated pieces and motion graphics, a format that is trending right now: illustrated characters, text that moves with the voice, and facts you get in seconds. Made with Claude to explain, tell stories, and promote.",
+    processIndex: "03 / HOW WE WORK",
     processH2: ["From an idea to ads ready", "to run in 4 steps."],
     steps: [
       { n: "01", title: "Brief and commercial angle", copy: "We define your product, who you sell to, and the offer that will trigger the click or the purchase." },

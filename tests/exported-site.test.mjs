@@ -10,6 +10,7 @@ import test from "node:test";
 
 const OUT = new URL("../out/", import.meta.url);
 const manifest = JSON.parse(await readFile(new URL("../data/manifest.json", import.meta.url), "utf8"));
+const manifest2d = JSON.parse(await readFile(new URL("../data/manifest-2d.json", import.meta.url), "utf8"));
 const projects = JSON.parse(await readFile(new URL("../data/projects.json", import.meta.url), "utf8"));
 
 /** El export estático escribe `ruta.html`; algunas versiones usan `ruta/index.html`. */
@@ -94,8 +95,20 @@ test("la página de videos publica todas las piezas del manifiesto", async () =>
   }
 });
 
+test("la animación 2D tiene su propia sección, aparte de los videos con IA", async () => {
+  const html = await readPage("/servicios/videos");
+  assert.ok(manifest2d.length > 0, "el manifiesto 2D no puede estar vacío");
+  assert.match(html, /animacion-2d/);
+  for (const reel of manifest2d) {
+    assert.match(html, new RegExp(reel.poster.replace(/[/.]/g, "\$&")), `falta el poster ${reel.poster}`);
+    assert.ok(await exists(reel.src), `no se exportó el video ${reel.src}`);
+    assert.ok(await exists(reel.poster), `no se exportó el poster ${reel.poster}`);
+    assert.ok(!manifest.some((m) => m.slug === reel.slug), `${reel.slug} está mezclado con los videos con IA`);
+  }
+});
+
 test("ningún video supera los 10 MB", () => {
-  const heavy = manifest.filter((reel) => reel.bytes > 10 * 1024 * 1024);
+  const heavy = [...manifest, ...manifest2d].filter((reel) => reel.bytes > 10 * 1024 * 1024);
   assert.deepEqual(heavy.map((r) => `${r.slug} (${(r.bytes / 1048576).toFixed(1)}MB)`), [], "hay videos demasiado pesados: vuelve a correr `npm run videos`");
 });
 

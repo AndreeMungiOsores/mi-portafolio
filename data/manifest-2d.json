@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "animacion-ceba-san-martin",
+    "source": "animacion-ceba-san-martin.mp4",
+    "src": "/videos-2d/animacion-ceba-san-martin.mp4",
+    "poster": "/videos-2d/animacion-ceba-san-martin.jpg",
+    "width": 720,
+    "height": 1280,
+    "orientation": "vertical",
+    "duration": 42,
+    "bytes": 3451579
+  },
+  {
+    "slug": "animacion-consumo-electrico",
+    "source": "animacion-consumo-electrico.mp4",
+    "src": "/videos-2d/animacion-consumo-electrico.mp4",
+    "poster": "/videos-2d/animacion-consumo-electrico.jpg",
+    "width": 720,
+    "height": 1280,
+    "orientation": "vertical",
+    "duration": 50,
+    "bytes": 4591066
+  },
+  {
+    "slug": "animacion-eurobraces-ortodoncia",
+    "source": "animacion-eurobraces-ortodoncia.mp4",
+    "src": "/videos-2d/animacion-eurobraces-ortodoncia.mp4",
+    "poster": "/videos-2d/animacion-eurobraces-ortodoncia.jpg",
+    "width": 720,
+    "height": 1280,
+    "orientation": "vertical",
+    "duration": 55,
+    "bytes": 5617880
+  },
+  {
+    "slug": "animacion-gatos-parque-kennedy",
+    "source": "animacion-gatos-parque-kennedy.mp4",
+    "src": "/videos-2d/animacion-gatos-parque-kennedy.mp4",
+    "poster": "/videos-2d/animacion-gatos-parque-kennedy.jpg",
+    "width": 720,
+    "height": 1280,
+    "orientation": "vertical",
+    "duration": 46,
+    "bytes": 8036973
+  },
+  {
+    "slug": "animacion-pajarito-negro-de-lima",
+    "source": "animacion-pajarito-negro-de-lima.mp4",
+    "src": "/videos-2d/animacion-pajarito-negro-de-lima.mp4",
+    "poster": "/videos-2d/animacion-pajarito-negro-de-lima.jpg",
+    "width": 720,
+    "height": 1280,
+    "orientation": "vertical",
+    "duration": 42,
+    "bytes": 2857489
+  }
+]

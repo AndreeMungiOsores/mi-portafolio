@@ -3,6 +3,8 @@
  *
  *   npm run videos                  -> usa la carpeta por defecto
  *   npm run videos -- "D:/otra/ruta"
+ *   npm run videos -- "D:/otra/ruta" 2d   -> conjunto aparte (animación 2D):
+ *                                            public/videos-2d y data/manifest-2d.json
  *
  * Por cada archivo genera:
  *   public/videos/<slug>.mp4   H.264 optimizado para streaming progresivo
@@ -19,8 +21,11 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const SOURCE_DIR = process.argv[2] ?? "C:/Users/Andree/Desktop/marketing/videos";
-const OUT_DIR = join(ROOT, "public/videos");
-const MANIFEST = join(ROOT, "data/manifest.json");
+/** Conjunto opcional (3.er argumento): lo que no es video con IA va en su propia carpeta y manifiesto. */
+const SET = process.argv[3] ?? "";
+const PUBLIC_DIR = SET ? `videos-${SET}` : "videos";
+const OUT_DIR = join(ROOT, "public", PUBLIC_DIR);
+const MANIFEST = join(ROOT, SET ? `data/manifest-${SET}.json` : "data/manifest.json");
 
 /** Alto objetivo para verticales y ancho objetivo para horizontales. */
 const VERTICAL_HEIGHT = 1280;
@@ -168,8 +173,8 @@ async function main() {
     return {
       slug,
       source: file,
-      src: `/videos/${slug}.mp4`,
-      poster: `/videos/${slug}.jpg`,
+      src: `/${PUBLIC_DIR}/${slug}.mp4`,
+      poster: `/${PUBLIC_DIR}/${slug}.jpg`,
       width: out.width,
       height: out.height,
       orientation,
@@ -192,11 +197,11 @@ async function main() {
   const before = sources.length;
   const totalOut = entries.reduce((sum, entry) => sum + entry.bytes, 0);
   console.log(
-    `\n${before} videos listos en public/videos (${(totalOut / 1048576).toFixed(1)}MB en total).`,
+    `\n${before} videos listos en public/${PUBLIC_DIR} (${(totalOut / 1048576).toFixed(1)}MB en total).`,
   );
   console.log(`Manifiesto: ${MANIFEST}`);
 
-  const copy = await readFile(join(ROOT, "app/servicios/videos/reels.ts"), "utf8");
+  const copy = await readFile(join(ROOT, SET ? `data/reels-${SET}.ts` : "data/reels.ts"), "utf8").catch(() => "");
   const missing = entries.filter((entry) => !copy.includes(`"${entry.slug}"`));
   if (missing.length > 0) {
     console.log(

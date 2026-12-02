@@ -5,6 +5,7 @@ import { CtaBand } from "../../components/CtaBand";
 import { ReelGrid } from "../../components/ReelGrid";
 import { SectionHead } from "../../components/ui";
 import { horizontalReels, verticalReels } from "../../../data/reels";
+import { animReels } from "../../../data/reels-2d";
 
 export function VideosContent() {
   const { t } = useLanguage();
@@ -50,6 +51,19 @@ export function VideosContent() {
           ) : null}
         </div>
       </section>
+
+      {animReels.length > 0 ? (
+        <section className="sec tight" id="animacion-2d">
+          <div className="shell">
+            <SectionHead index={v.anim2dIndex} aside={v.anim2dLead}>
+              {v.anim2dH2[0]}
+              <br />
+              {v.anim2dH2[1]}
+            </SectionHead>
+            <ReelGrid reels={animReels} />
+          </div>
+        </section>
+      ) : null}
 
       <section className="sec tight">
         <div className="shell">
