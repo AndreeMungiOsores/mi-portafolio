@@ -440,5 +440,71 @@
     },
     "slug": "erp-constructora",
     "category": "operaciones"
+  },
+  {
+    "title": "Control de Personal",
+    "eyebrow": "Portal a medida · SSOMA y personal de obra",
+    "lead": "Un portal para llevar el expediente de cada trabajador de obra (EMO, SCTR e inducción) con alertas de vencimiento, fotochecks con QR y planilla de tareo.",
+    "order": 10,
+    "challenge": "Una constructora necesitaba tener en un solo lugar los documentos de seguridad y salud de su personal (EMO, SCTR de salud y pensión e inducción) y enterarse a tiempo de cuáles estaban por vencer.",
+    "solution": "Construimos un portal web a medida con un expediente digital por trabajador: cada documento con su fecha de vencimiento y su archivo para descargar. Un tablero muestra qué está vigente, por vencer o vencido, y una pantalla de alertas lista lo que hay que renovar. La constancia mensual del SCTR se sube en PDF y el sistema lee la vigencia, el número de póliza y la lista de asegurados, sin usar IA. Genera fotochecks con QR, de a uno o en hojas A4 de ocho, y el QR consulta los vencimientos y se actualiza solo. Suma planilla de tareo diario por área y mes con exportación a PDF para firma, programación semanal de equipos sin cruces de horario, exportación a Excel, roles de acceso y respaldos automáticos cifrados dos veces al día, con prueba de restauración.",
+    "impact": "El equipo de seguridad y salud ya lo usa: los vencimientos se ven de un vistazo y cada trabajador tiene un fotocheck con QR que siempre muestra su estado actual.",
+    "stack": [
+      "Node.js",
+      "PostgreSQL",
+      "Supabase",
+      "Vercel",
+      "GitHub Actions",
+      "JavaScript"
+    ],
+    "carousel": [
+      {
+        "src": "/projects/control-personal-directorio.webp",
+        "alt": "Directorio de trabajadores con indicadores de documentos vigentes, por vencer y vencidos, y el estado de EMO, SCTR e inducción de cada persona",
+        "label": "Directorio de personal"
+      },
+      {
+        "src": "/projects/control-personal-fotocheck.webp",
+        "alt": "Fotocheck de un trabajador con su foto, categoría, proyecto y código QR de consulta",
+        "label": "Fotocheck con QR"
+      },
+      {
+        "src": "/projects/control-personal-fotochecks.webp",
+        "alt": "Lista para seleccionar trabajadores e imprimir sus fotochecks",
+        "label": "Fotochecks"
+      },
+      {
+        "src": "/projects/control-personal-vencimientos.webp",
+        "alt": "Pantalla de alertas con los documentos vencidos y por vencer del personal",
+        "label": "Vencimientos"
+      },
+      {
+        "src": "/projects/control-personal-tareo.webp",
+        "alt": "Planilla de tareo diario por área y mes, con la leyenda de estados de asistencia",
+        "label": "Planilla de tareo"
+      },
+      {
+        "src": "/projects/control-personal-equipos.webp",
+        "alt": "Calendario semanal para programar los equipos por actividad sin cruces de horario",
+        "label": "Programación de equipos"
+      }
+    ],
+    "en": {
+      "eyebrow": "Custom portal · Health and safety and site staff",
+      "lead": "A portal that keeps each site worker's file (medical exam, SCTR insurance, and induction) with expiry alerts, QR photo badges, and a timesheet.",
+      "impact": "The health and safety team already uses it: expiries are visible at a glance, and every worker has a QR badge that always shows their current status.",
+      "stack": [
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "Vercel",
+        "GitHub Actions",
+        "JavaScript"
+      ],
+      "challenge": "A construction company needed to keep its staff's health and safety documents (medical exam, health and pension SCTR insurance, and induction) in one place and find out in time which ones were about to expire.",
+      "solution": "We built a custom web portal with a digital file for each worker: every document with its expiry date and a file to download. A dashboard shows what is valid, about to expire, or expired, and an alerts screen lists what needs renewing. The monthly SCTR certificate is uploaded as a PDF and the system reads the validity, the policy number, and the list of insured people, without using AI. It generates QR photo badges, one at a time or on A4 sheets of eight, and the QR checks the expiry dates and updates itself. It adds a daily timesheet by area and month with PDF export for signing, weekly equipment scheduling with no time clashes, Excel export, access roles, and automatic encrypted backups twice a day, with a restore test."
+    },
+    "slug": "control-personal",
+    "category": "operaciones"
   }
 ]

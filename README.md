@@ -26,7 +26,7 @@ Web de la marca **Mungi lat** (reemplaza al portafolio personal de Andree Mungi)
 | Qué | Archivo |
 |---|---|
 | Todos los textos (ES/EN), WhatsApp, redes, paquetes, FAQ | `app/copy.ts` |
-| Los 9 casos (textos, stack, capturas) | `data/projects.json` |
+| Los 10 casos (textos, stack, capturas) | `data/projects.json` |
 | Títulos de los videos | `data/reels.ts` |
 | Estilos y colores | `app/globals.css` |
 | Poses del Cubo | `public/cubo/*.webp` (originales en `docs/marca/assets/`) |
