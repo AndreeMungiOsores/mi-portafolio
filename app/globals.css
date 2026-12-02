@@ -146,6 +146,8 @@ h3 { font: 700 26px / 1.15 var(--ui); letter-spacing: -0.03em; }
 .case-card { padding: 18px 18px 28px; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
 .case-card:hover { transform: translateY(-4px); box-shadow: 0 30px 70px rgba(31, 79, 216, 0.16); }
 .case-link { display: block; }
+/* Todas las portadas de las tarjetas con la misma proporción, sin importar la forma de la captura. */
+.case-card .shot > img { aspect-ratio: 2 / 1; object-fit: cover; object-position: top; }
 .case-body { padding: 22px 10px 0; }
 .case-body h3 { margin: 0 0 10px; font-size: 28px; }
 .case-body p { font: 400 17px / 1.5 var(--ui); color: var(--texto); min-height: 78px; }
