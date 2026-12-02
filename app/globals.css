@@ -221,10 +221,12 @@ h3 { font: 700 26px / 1.15 var(--ui); letter-spacing: -0.03em; }
 
 /* casos */
 .cases-grid { margin-bottom: 100px; }
-.next9 { border: 2px dashed var(--cielo); background: rgba(232, 240, 255, 0.6); box-shadow: none; padding: 40px 34px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: 380px; align-items: flex-start; }
+.next9 { border: 2px dashed var(--cielo); background: rgba(232, 240, 255, 0.6); box-shadow: none; padding: 28px 34px 40px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: 380px; align-items: flex-start; }
 .next9 > *:not(.cubo) { position: relative; }
 .next9 h3 { font-size: 32px; margin: 12px 0 18px; }
-.next9-cubo { position: absolute; left: -10px; top: -40px; width: 420px; max-width: none; }
+/* El Cubo va en el flujo (arriba, centrado) y no absoluto: así la tarjeta se ve igual en cualquier fila o ancho de la cuadrícula. */
+.next9-cubo { position: relative; width: min(300px, 78%); max-width: none; align-self: center; margin: 0 0 -34px; flex: none; }
+.next9 > .next9-cubo { margin-top: auto; }
 
 /* detalle de caso */
 .case-head { padding: 60px 0 30px; }
