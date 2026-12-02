@@ -35,7 +35,7 @@ export function CasosContent() {
           <button type="button" className={filter === "all" ? "chip on" : "chip"} aria-pressed={filter === "all"} onClick={() => setFilter("all")}>
             {c.all} · {cases.length}
           </button>
-          {CATEGORIES.map((cat) => (
+          {CATEGORIES.filter((cat) => count(cat) > 0).map((cat) => (
             <button
               type="button"
               key={cat}

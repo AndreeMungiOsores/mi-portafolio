@@ -40,7 +40,7 @@ export function ServiciosContent() {
             <h2>{s.automation.title}</h2>
             <p className="lead">{s.automation.lead}</p>
             <CheckList items={s.automation.items} />
-            <ButtonLink href="/casos/crm-whatsapp" variant="p">{s.automation.cta}</ButtonLink>
+            <ButtonLink href="/casos" variant="p">{s.automation.cta}</ButtonLink>
           </div>
           <Shot src="/projects/captura-de-pantalla-2026-09-05-223524-23e139.webp" />
         </section>

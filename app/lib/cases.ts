@@ -46,7 +46,6 @@ export function coverOf(c: CaseStudy): string {
     "eurobraces-center": "/projects/eurobraces-home-hero.webp",
     "clickenla-bio": "/projects/clickenlabio-landing.webp",
     plazaderma: "/projects/blissmap-public-map.webp",
-    "crm-whatsapp": c.image ?? "",
   };
   return preferred[c.slug] ?? c.carousel?.[0]?.src ?? c.image ?? "";
 }
