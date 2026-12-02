@@ -434,5 +434,72 @@
     },
     "slug": "control-personal",
     "category": "operaciones"
+  },
+  {
+    "title": "NativoLab",
+    "eyebrow": "Plataforma de cursos · Pasarela de pago Culqi",
+    "lead": "Landing y plataforma de inscripción para una escuela de postproducción audiovisual, con cobro en línea mediante pasarela de pago.",
+    "liveUrl": "https://nativopost.pe/nativolab/index.html",
+    "order": 11,
+    "challenge": "Una escuela de postproducción audiovisual necesitaba vender sus cursos por internet: captar interesados, inscribirlos y cobrar en línea, con opciones de pago que se adapten a cada alumno.",
+    "solution": "Construimos la landing y la plataforma de inscripción. Quien deja sus datos recibe el sílabo del curso por correo y, al elegir comprar, decide cómo pagar: pago completo con descuento, o una separación más cuotas. El cobro con tarjeta se hace con la pasarela de pago de Culqi, con confirmación al instante; también se puede pagar por QR o por transferencia bancaria subiendo el comprobante para su verificación. Incluye cuenta del alumno para seguir sus inscripciones y pagos, panel de administración con inscripciones, pagos y leads, libro de reclamaciones, términos y condiciones, y medición con Google Analytics, Meta Pixel y Tag Manager para las campañas.",
+    "impact": "El sitio ya está en uso: cobra en línea con tarjeta, QR o transferencia y queda listo para campañas de publicidad con su medición.",
+    "stack": [
+      "Pasarela de pago Culqi",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Google Analytics 4",
+      "Meta Pixel"
+    ],
+    "carousel": [
+      {
+        "src": "/projects/nativolab-pasarela-culqi.webp",
+        "alt": "Pasarela de pago de Culqi abierta sobre la página de cursos, con los campos de tarjeta, vencimiento y código de seguridad",
+        "label": "Pasarela de pago Culqi"
+      },
+      {
+        "src": "/projects/nativolab-opciones-pago.webp",
+        "alt": "Ventana para elegir entre pago completo con descuento o separación más cuotas",
+        "label": "Pago completo o en cuotas"
+      },
+      {
+        "src": "/projects/nativolab-metodos-pago.webp",
+        "alt": "Ventana para elegir cómo pagar la separación: tarjeta, QR o transferencia bancaria",
+        "label": "Tarjeta, QR o transferencia"
+      },
+      {
+        "src": "/projects/nativolab-landing.webp",
+        "alt": "Portada de la landing de NativoLab con el formulario para recibir el sílabo",
+        "label": "Landing"
+      },
+      {
+        "src": "/projects/nativolab-cursos.webp",
+        "alt": "Sección de cursos con los botones para comprar cada uno",
+        "label": "Cursos"
+      },
+      {
+        "src": "/projects/nativolab-que-es.webp",
+        "alt": "Sección que explica qué es NativoLab y su enfoque de formación",
+        "label": "Qué es NativoLab"
+      }
+    ],
+    "en": {
+      "eyebrow": "Course platform · Culqi payment gateway",
+      "lead": "A landing page and enrollment platform for an audiovisual post-production school, with online payments through a payment gateway.",
+      "impact": "The site is already in use: it takes payments online by card, QR, or bank transfer and is ready for ad campaigns with its tracking in place.",
+      "stack": [
+        "Culqi payment gateway",
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "Google Analytics 4",
+        "Meta Pixel"
+      ],
+      "challenge": "An audiovisual post-production school needed to sell its courses online: attract interested people, enroll them, and charge online, with payment options that suit each student.",
+      "solution": "We built the landing page and the enrollment platform. People who leave their details receive the course syllabus by email and, when they choose to buy, decide how to pay: full payment with a discount, or a reservation fee plus installments. Card payments go through the Culqi payment gateway with instant confirmation; they can also pay by QR or by bank transfer, uploading the receipt for verification. It includes a student account to follow enrollments and payments, an admin panel with enrollments, payments, and leads, a complaints book, terms and conditions, and tracking with Google Analytics, Meta Pixel, and Tag Manager for campaigns."
+    },
+    "slug": "nativolab",
+    "category": "web"
   }
 ]

@@ -1,7 +1,7 @@
 /**
  * Verifica el sitio ya exportado en `out/`. Corre con `npm test`, que hace el
  * build antes. Comprueba que las páginas existen, que el contenido migrado está
- * completo (8 casos, WhatsApp, video) y que no quedó nada de la parte personal
+ * completo (9 casos, WhatsApp, video) y que no quedó nada de la parte personal
  * del portafolio anterior.
  */
 import assert from "node:assert/strict";
@@ -48,8 +48,8 @@ test("el inicio presenta la marca, enlaza los servicios y el WhatsApp", async ()
   }
 });
 
-test("los 8 casos están en el índice y cada uno tiene su página con reto y solución", async () => {
-  assert.equal(projects.length, 8);
+test("los 9 casos están en el índice y cada uno tiene su página con reto y solución", async () => {
+  assert.equal(projects.length, 9);
   const index = await readPage("/casos");
   for (const p of projects) {
     assert.match(index, new RegExp(`href="/casos/${p.slug}"`), `falta ${p.slug} en el índice`);
