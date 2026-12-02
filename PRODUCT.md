@@ -18,7 +18,7 @@ Software, automatización, web y video en un solo lugar, de punta a punta y a la
 
 ## Capabilities and Constraints
 
-- 8 casos de estudio reales (`data/projects.json`) con capturas, stack y resultados confirmados por el usuario. Usar tal cual; nunca inventar cifras, resultados ni testimonios. No hay testimonios.
+- 9 casos de estudio reales (`data/projects.json`) con capturas, stack y resultados confirmados por el usuario. Usar tal cual; nunca inventar cifras, resultados ni testimonios. No hay testimonios.
 - Sitio 100 % estático (`output: "export"`, Vercel). Cualquier funcionalidad dinámica requiere reconsiderar esa restricción.
 - Bilingüe ES/EN con el texto en `app/copy.ts` (y `data/projects.json` para los casos).
 - Video con IA: piezas en `public/videos`, textos en `data/reels.ts`, conversión con `npm run videos`.
@@ -29,7 +29,7 @@ Identidad de **Mungi lat** (`docs/marca/MANUAL.md`): base clara con cuadrícula 
 
 ## Open Decisions (pendientes de confirmar)
 
-- Cifras migradas tal cual: «-70 % de costo», «48-72 h» (video) y «8 casos reales».
+- Cifras migradas tal cual: «-70 % de costo», «48-72 h» (video) y «9 casos reales».
 - Paquetes de páginas web con precio «A convenir».
 - Categorías de «Casos» (Web, Producto, CRM, Operaciones, Automatización), deducidas de los textos.
 - El caso EuroBraces tiene un resultado solo en inglés («indexed within hours…»); en español está vacío.

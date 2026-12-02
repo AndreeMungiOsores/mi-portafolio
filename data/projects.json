@@ -379,5 +379,66 @@
     },
     "slug": "rindegastos",
     "category": "operaciones"
+  },
+  {
+    "title": "ERP Constructora",
+    "eyebrow": "ERP a medida · Construcción y logística",
+    "lead": "Un solo sistema web para llevar compras, almacén, maquinaria, personal, obra y finanzas de una empresa constructora.",
+    "order": 9,
+    "challenge": "Una empresa constructora necesitaba gestionar en un solo sistema, propio y accesible desde cualquier navegador, todo el ciclo de compras y logística junto con la obra, la maquinaria, el personal y las finanzas.",
+    "solution": "Construimos un ERP web a medida con 19 módulos y unas 90 pantallas. El corazón es el ciclo de compras, conectado de punta a punta: requerimiento, cotización, comparativo, orden de compra o servicio, valorización, conformidad, factura y pago, con almacén valorizado a costo promedio. Se suman maquinaria y combustible, personal con tareos y planillas, asistencia con foto y ubicación desde el celular, SSOMA, alquileres, ventas con flujo de caja, gestión de proyectos (partidas, presupuestos, valorizaciones y visor IFC) y facturación electrónica en modo beta. Incluye lectura de cotizaciones y comprobantes con IA, importación y exportación a Excel y PDF, y permisos por módulo y por proyecto.",
+    "impact": "El equipo ya lo usa: cada compra se sigue de la solicitud al pago y toda la operación se consulta desde un solo panel, en computadora o celular.",
+    "stack": [
+      "Node.js 22",
+      "PostgreSQL",
+      "JavaScript",
+      "Supabase",
+      "Vercel",
+      "IA para leer documentos"
+    ],
+    "carousel": [
+      {
+        "src": "/projects/erp-panel-inicio.webp",
+        "alt": "Panel de inicio del ERP con el flujo de compras integrado y los indicadores de cada área",
+        "label": "Panel de inicio"
+      },
+      {
+        "src": "/projects/erp-orden-compra.webp",
+        "alt": "Detalle de una orden de compra con sus pagos, valorizaciones, conformidades y factura",
+        "label": "Orden de compra trazable"
+      },
+      {
+        "src": "/projects/erp-maquinaria-dashboard.webp",
+        "alt": "Dashboard de maquinaria con combustible, horas reales y valorizadas y costos",
+        "label": "Maquinaria y combustible"
+      },
+      {
+        "src": "/projects/erp-flujo-caja.webp",
+        "alt": "Flujo de caja con ingresos, egresos y saldo acumulado por mes",
+        "label": "Flujo de caja"
+      },
+      {
+        "src": "/projects/erp-menu-modulos.webp",
+        "alt": "Menú lateral con las 19 secciones del ERP desplegadas",
+        "label": "19 módulos en un menú"
+      }
+    ],
+    "en": {
+      "eyebrow": "Custom ERP · Construction and logistics",
+      "lead": "A single web system to run purchasing, warehouse, machinery, staff, site works, and finance for a construction company.",
+      "impact": "The team already uses it: every purchase can be followed from request to payment, and the whole operation is checked from one dashboard, on computer or phone.",
+      "stack": [
+        "Node.js 22",
+        "PostgreSQL",
+        "JavaScript",
+        "Supabase",
+        "Vercel",
+        "AI document reading"
+      ],
+      "challenge": "A construction company needed to manage, in a single system of its own that works from any browser, the whole purchasing and logistics cycle together with site works, machinery, staff, and finance.",
+      "solution": "We built a custom web ERP with 19 modules and about 90 screens. At its core is the purchasing cycle, connected end to end: requisition, quotation, comparison, purchase or service order, valuation, acceptance, invoice, and payment, with warehouse stock valued at average cost. On top of that: machinery and fuel, staff with timesheets and payroll, attendance with photo and location from the phone, health and safety (SSOMA), rentals, sales with cash flow, project management (line items, budgets, valuations, and an IFC viewer), and electronic invoicing in beta. It includes AI reading of quotations and receipts, Excel and PDF import and export, and permissions per module and per project."
+    },
+    "slug": "erp-constructora",
+    "category": "operaciones"
   }
 ]
