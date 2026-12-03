@@ -517,24 +517,14 @@
     ],
     "carousel": [
       {
-        "src": "/projects/rindegastos-app-portada.webp",
-        "alt": "Tres pantallas de la app RindeGastos en celulares: inicio con el estado de los reembolsos, escaneo del comprobante y detalle del gasto",
-        "label": "La app"
+        "src": "/projects/rindegastos-app-pasos-1-3.webp",
+        "alt": "Pasos 1 a 3 de la app RindeGastos sobre fondo blanco, con los logos de Microsoft y Power Apps: inicio con el estado de los reembolsos, escaneo del comprobante y análisis del comprobante",
+        "label": "Inicio, escaneo y análisis"
       },
       {
-        "src": "/projects/rindegastos-app-escanear.webp",
-        "alt": "Pantalla para escanear el comprobante y pantalla que analiza el comprobante con una barra de avance",
-        "label": "Escanear y analizar"
-      },
-      {
-        "src": "/projects/rindegastos-app-datos.webp",
-        "alt": "Detalle del gasto con los datos extraídos del comprobante y pantalla para clasificar el tipo de gasto",
+        "src": "/projects/rindegastos-app-pasos-4-5.webp",
+        "alt": "Pasos 4 y 5 de la app RindeGastos: detalle del gasto con los datos extraídos del comprobante y clasificación del tipo de gasto",
         "label": "Datos y tipo de gasto"
-      },
-      {
-        "src": "/projects/rindegastos-app-flujo.webp",
-        "alt": "Las cinco pantallas de la app en fila, del inicio al detalle del gasto",
-        "label": "El flujo completo"
       }
     ],
     "en": {
