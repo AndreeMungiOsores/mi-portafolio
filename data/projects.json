@@ -501,5 +501,55 @@
     },
     "slug": "nativolab",
     "category": "web"
+  },
+  {
+    "title": "RindeGastos Móvil",
+    "eyebrow": "App móvil · Power Apps",
+    "lead": "Una app móvil en Power Apps para que visitadores médicos y trabajadores reporten sus gastos escaneando el comprobante y den seguimiento a sus reembolsos.",
+    "order": 12,
+    "challenge": "Los visitadores médicos y otros trabajadores de una empresa hacen gastos de atención al personal, reuniones y similares que la empresa les desembolsa después. Necesitaban reportarlos de forma ordenada, que llegaran a finanzas y poder ver cuáles ya les reembolsaron y cuáles no.",
+    "solution": "Construimos una app móvil en Power Apps. El usuario escanea el comprobante con la cámara o lo elige de la galería, y la app extrae los datos de forma automática: detecta el tipo de documento, lee el código QR, el RUC, el monto y el comercio, y valida la información. Después clasifica el gasto (atención al personal, representación, activación o movilidad), agrega un detalle y, si quiere, una foto de evidencia. La pantalla de inicio muestra el estado de sus reembolsos, los gastos pendientes de aprobación y su actividad reciente, y el historial permite seguir cada gasto enviado. Cada reporte llega a finanzas, donde se revisa y se desembolsa.",
+    "impact": "Cada trabajador registra sus gastos desde el celular y ve en todo momento cuáles están pendientes y cuáles ya se reembolsaron, y finanzas recibe los reportes ya documentados.",
+    "stack": [
+      "Power Apps",
+      "Power Platform",
+      "Escaneo de comprobantes"
+    ],
+    "carousel": [
+      {
+        "src": "/projects/rindegastos-app-portada.webp",
+        "alt": "Tres pantallas de la app RindeGastos en celulares: inicio con el estado de los reembolsos, escaneo del comprobante y detalle del gasto",
+        "label": "La app"
+      },
+      {
+        "src": "/projects/rindegastos-app-escanear.webp",
+        "alt": "Pantalla para escanear el comprobante y pantalla que analiza el comprobante con una barra de avance",
+        "label": "Escanear y analizar"
+      },
+      {
+        "src": "/projects/rindegastos-app-datos.webp",
+        "alt": "Detalle del gasto con los datos extraídos del comprobante y pantalla para clasificar el tipo de gasto",
+        "label": "Datos y tipo de gasto"
+      },
+      {
+        "src": "/projects/rindegastos-app-flujo.webp",
+        "alt": "Las cinco pantallas de la app en fila, del inicio al detalle del gasto",
+        "label": "El flujo completo"
+      }
+    ],
+    "en": {
+      "eyebrow": "Mobile app · Power Apps",
+      "lead": "A mobile app built on Power Apps so medical sales reps and employees can report their expenses by scanning the receipt and follow their reimbursements.",
+      "impact": "Every employee logs expenses from their phone and can see at any time which are pending and which have been reimbursed, and finance receives the reports already documented.",
+      "stack": [
+        "Power Apps",
+        "Power Platform",
+        "Receipt scanning"
+      ],
+      "challenge": "Medical sales reps and other employees of a company make expenses for staff hospitality, meetings, and the like that the company reimburses later. They needed to report them in an orderly way, have them reach finance, and see which ones had been reimbursed and which had not.",
+      "solution": "We built a mobile app on Power Apps. The user scans the receipt with the camera or picks it from the gallery, and the app extracts the data automatically: it detects the document type and reads the QR code, the tax ID, the amount, and the merchant, and validates the information. Then the expense is categorized (staff hospitality, representation, activation, or transport), with a detail and, optionally, a photo as evidence. The home screen shows the status of their reimbursements, expenses pending approval, and recent activity, and the history lets them follow every submitted expense. Each report reaches finance, where it is reviewed and paid out."
+    },
+    "slug": "rindegastos-movil",
+    "category": "operaciones"
   }
 ]
