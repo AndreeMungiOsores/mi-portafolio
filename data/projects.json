@@ -258,61 +258,10 @@
     "category": "crm"
   },
   {
-    "title": "Rindegastos",
-    "eyebrow": "Fintech interna · Operaciones",
-    "lead": "Un centro de control para revisar, aprobar, exportar y desembolsar gastos empresariales.",
-    "order": 7,
-    "challenge": "Reunir comprobantes, datos de vendedores, estados de aprobación y desembolsos que vivían dispersos en procesos manuales.",
-    "solution": "Construimos un panel con filtros avanzados, revisión de vouchers, edición, exportaciones con imágenes, préstamos internos e integración con Dataverse.",
-    "impact": "Reduce trabajo operativo, mejora la trazabilidad y concentra decisiones financieras en una interfaz auditable.",
-    "stack": [
-      "Next.js 14",
-      "React 18",
-      "Dataverse",
-      "Microsoft Graph",
-      "ExcelJS",
-      "JSZip"
-    ],
-    "carousel": [
-      {
-        "src": "/projects/captura-de-pantalla-2026-09-13-161613-a82347.webp",
-        "alt": "Panel general de Rindegastos con indicadores, filtros y listado de comprobantes",
-        "label": "Panel de gastos"
-      },
-      {
-        "src": "/projects/captura-de-pantalla-2026-09-13-161751-5e1062.webp",
-        "alt": "Detalle de un gasto en Rindegastos con información del vendedor y fotografía del comprobante",
-        "label": "Revisión de comprobantes"
-      },
-      {
-        "src": "/projects/captura-de-pantalla-2026-09-13-161638-0e1ef4.webp",
-        "alt": "",
-        "label": "Estadísticas financieras"
-      }
-    ],
-    "en": {
-      "eyebrow": "Internal fintech · Operations",
-      "lead": "A control center to review, approve, export, and disburse business expenses.",
-      "impact": "Cuts operational work, improves traceability, and centralizes financial decisions in an auditable interface.",
-      "stack": [
-        "Next.js 14",
-        "React 18",
-        "Dataverse",
-        "Microsoft Graph",
-        "ExcelJS",
-        "JSZip"
-      ],
-      "challenge": "Bringing together receipts, salesperson data, approval statuses, and disbursements that lived scattered across manual processes.",
-      "solution": "We built a panel with advanced filters, voucher review, editing, exports with images, internal loans, and Dataverse integration."
-    },
-    "slug": "rindegastos",
-    "category": "operaciones"
-  },
-  {
     "title": "ERP Constructora",
     "eyebrow": "ERP a medida · Construcción y logística",
     "lead": "Un solo sistema web para llevar compras, almacén, maquinaria, personal, obra y finanzas de una empresa constructora.",
-    "order": 8,
+    "order": 7,
     "challenge": "Una empresa constructora necesitaba gestionar en un solo sistema, propio y accesible desde cualquier navegador, todo el ciclo de compras y logística junto con la obra, la maquinaria, el personal y las finanzas.",
     "solution": "Construimos un ERP web a medida con 19 módulos y unas 90 pantallas. El corazón es el ciclo de compras, conectado de punta a punta: requerimiento, cotización, comparativo, orden de compra o servicio, valorización, conformidad, factura y pago, con almacén valorizado a costo promedio. Se suman maquinaria y combustible, personal con tareos y planillas, asistencia con foto y ubicación desde el celular, SSOMA, alquileres, ventas con flujo de caja, gestión de proyectos (partidas, presupuestos, valorizaciones y visor IFC) y facturación electrónica en modo beta. Incluye lectura de cotizaciones y comprobantes con IA, importación y exportación a Excel y PDF, y permisos por módulo y por proyecto.",
     "impact": "El equipo ya lo usa: cada compra se sigue de la solicitud al pago y toda la operación se consulta desde un solo panel, en computadora o celular.",
@@ -373,7 +322,7 @@
     "title": "Control de Personal",
     "eyebrow": "Portal a medida · SSOMA y personal de obra",
     "lead": "Un portal para llevar el expediente de cada trabajador de obra (EMO, SCTR e inducción) con alertas de vencimiento, fotochecks con QR y planilla de tareo.",
-    "order": 9,
+    "order": 8,
     "challenge": "Una constructora necesitaba tener en un solo lugar los documentos de seguridad y salud de su personal (EMO, SCTR de salud y pensión e inducción) y enterarse a tiempo de cuáles estaban por vencer.",
     "solution": "Construimos un portal web a medida con un expediente digital por trabajador: cada documento con su fecha de vencimiento y su archivo para descargar. Un tablero muestra qué está vigente, por vencer o vencido, y una pantalla de alertas lista lo que hay que renovar. La constancia mensual del SCTR se sube en PDF y el sistema lee la vigencia, el número de póliza y la lista de asegurados, sin usar IA. Genera fotochecks con QR, de a uno o en hojas A4 de ocho, y el QR consulta los vencimientos y se actualiza solo. Suma planilla de tareo diario por área y mes con exportación a PDF para firma, programación semanal de equipos sin cruces de horario, exportación a Excel, roles de acceso y respaldos automáticos cifrados dos veces al día, con prueba de restauración.",
     "impact": "El equipo de seguridad y salud ya lo usa: los vencimientos se ven de un vistazo y cada trabajador tiene un fotocheck con QR que siempre muestra su estado actual.",
@@ -506,7 +455,7 @@
     "title": "RindeGastos Móvil",
     "eyebrow": "App móvil · Power Apps",
     "lead": "Una app móvil en Power Apps para que visitadores médicos y trabajadores reporten sus gastos escaneando el comprobante y den seguimiento a sus reembolsos.",
-    "order": 10,
+    "order": 9,
     "challenge": "Los visitadores médicos y otros trabajadores de una empresa hacen gastos de atención al personal, reuniones y similares que la empresa les desembolsa después. Necesitaban reportarlos de forma ordenada, que llegaran a finanzas y poder ver cuáles ya les reembolsaron y cuáles no.",
     "solution": "Construimos una app móvil en Power Apps. El usuario escanea el comprobante con la cámara o lo elige de la galería, y la app extrae los datos de forma automática: detecta el tipo de documento, lee el código QR, el RUC, el monto y el comercio, y valida la información. Después clasifica el gasto (atención al personal, representación, activación o movilidad), agrega un detalle y, si quiere, una foto de evidencia. La pantalla de inicio muestra el estado de sus reembolsos, los gastos pendientes de aprobación y su actividad reciente, y el historial permite seguir cada gasto enviado. Cada reporte llega a finanzas, donde se revisa y se desembolsa.",
     "impact": "Cada trabajador registra sus gastos desde el celular y ve en todo momento cuáles están pendientes y cuáles ya se reembolsaron, y finanzas recibe los reportes ya documentados.",
@@ -546,7 +495,7 @@
     "title": "RindeViajes",
     "eyebrow": "App móvil · Power Apps",
     "lead": "La app que convierte los viajes de trabajo en un proceso simple y ordenado: cada colaborador ve su viaje, su presupuesto por ciudad y su saldo, y rinde cada gasto desde el celular.",
-    "order": 11,
+    "order": 10,
     "challenge": "Los viajes de trabajo dejaban boletas perdidas, planillas en Excel y rendiciones eternas al volver. La empresa necesitaba que cada colaborador supiera cuánto podía gastar en cada ciudad y que finanzas recibiera todo ordenado y aprobado.",
     "solution": "Construimos una app móvil en Power Apps. Cada colaborador ve su viaje, su presupuesto por ciudad y su saldo en tiempo real. Registra cada gasto en segundos: toma o sube la foto de la boleta y la app lee el comprobante sola, o carga un PDF, una captura de Yape o Plin, un taxi con firma o incluso una compra pequeña sin comprobante. La app avisa si un comprobante ya fue registrado, para no duplicar el gasto. Al terminar en cada ciudad calcula cuánto se debe devolver y exige el comprobante de la transferencia, así el viaje se cierra con las cuentas claras. Para finanzas, todo llega ordenado, con aprobación por gasto, alertas cuando se excede el saldo y control total en el portal.",
     "impact": "Menos tiempo en papeleo para el equipo, y más control para la empresa: cada viaje se cierra con las cuentas claras y finanzas recibe todo ordenado.",
