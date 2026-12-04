@@ -454,21 +454,6 @@
     ],
     "carousel": [
       {
-        "src": "/projects/nativolab-pasarela-culqi.webp",
-        "alt": "Pasarela de pago de Culqi abierta sobre la página de cursos, con los campos de tarjeta, vencimiento y código de seguridad",
-        "label": "Pasarela de pago Culqi"
-      },
-      {
-        "src": "/projects/nativolab-opciones-pago.webp",
-        "alt": "Ventana para elegir entre pago completo con descuento o separación más cuotas",
-        "label": "Pago completo o en cuotas"
-      },
-      {
-        "src": "/projects/nativolab-metodos-pago.webp",
-        "alt": "Ventana para elegir cómo pagar la separación: tarjeta, QR o transferencia bancaria",
-        "label": "Tarjeta, QR o transferencia"
-      },
-      {
         "src": "/projects/nativolab-landing.webp",
         "alt": "Portada de la landing de NativoLab con el formulario para recibir el sílabo",
         "label": "Landing"
@@ -482,6 +467,21 @@
         "src": "/projects/nativolab-que-es.webp",
         "alt": "Sección que explica qué es NativoLab y su enfoque de formación",
         "label": "Qué es NativoLab"
+      },
+      {
+        "src": "/projects/nativolab-pasarela-culqi.webp",
+        "alt": "Pasarela de pago de Culqi abierta sobre la página de cursos, con los campos de tarjeta, vencimiento y código de seguridad",
+        "label": "Pasarela de pago Culqi"
+      },
+      {
+        "src": "/projects/nativolab-opciones-pago.webp",
+        "alt": "Ventana para elegir entre pago completo con descuento o separación más cuotas",
+        "label": "Pago completo o en cuotas"
+      },
+      {
+        "src": "/projects/nativolab-metodos-pago.webp",
+        "alt": "Ventana para elegir cómo pagar la separación: tarjeta, QR o transferencia bancaria",
+        "label": "Tarjeta, QR o transferencia"
       }
     ],
     "en": {
