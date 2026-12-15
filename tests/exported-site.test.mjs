@@ -78,6 +78,17 @@ test("no queda contenido personal del portafolio anterior", async () => {
   }
 });
 
+test("las cifras de casos del inicio y de /casos coinciden con data/projects.json", async () => {
+  const palabras = { 8: "Ocho", 9: "Nueve", 10: "Diez", 11: "Once", 12: "Doce", 13: "Trece", 14: "Catorce", 15: "Quince" };
+  const n = projects.length;
+  assert.ok(palabras[n], `agrega ${n} a la tabla de palabras de esta prueba`);
+  const casos = await readPage("/casos");
+  assert.match(casos, new RegExp(`${palabras[n]} proyectos`), `/casos no dice «${palabras[n]} proyectos»`);
+  const inicio = await readPage("/");
+  assert.match(inicio, new RegExp(`${palabras[n]} proyectos`), `el inicio no dice «${palabras[n]} proyectos»`);
+  assert.match(inicio, new RegExp(`Ver los ${n} casos`), `el inicio no dice «Ver los ${n} casos»`);
+});
+
 test("la voz de los casos y de las preguntas pasó a «nosotros»", async () => {
   for (const p of projects) {
     assert.doesNotMatch(p.solution, /\b(Diseñé|Construí|Implementé|Desarrollé|Sumé|conecté)\b/, `${p.slug} sigue en primera persona`);

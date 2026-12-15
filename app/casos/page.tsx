@@ -4,7 +4,7 @@ import { CasosContent } from "./CasosContent";
 export const metadata: Metadata = {
   title: "Casos",
   description:
-    "Ocho proyectos reales: CRM, paneles de operaciones, automatización, productos digitales y sitios web a medida, con capturas, stack y resultados.",
+    "Diez proyectos reales: CRM, paneles de operaciones, automatización, productos digitales y sitios web a medida, con capturas, stack y resultados.",
   alternates: { canonical: "/casos" },
 };
 

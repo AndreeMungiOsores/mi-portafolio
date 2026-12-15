@@ -6,7 +6,7 @@ Web de la marca **Mungi lat** (reemplaza al portafolio personal de Andree Mungi)
 
 - [x] Respaldo completo del sitio anterior.
 - [x] Vistas aprobadas (`docs/vistas/png/`).
-- [x] Sitio construido: inicio, servicios (+ páginas web y video con IA), casos (índice + 8 páginas), nosotros y contacto, 404, sitemap, robots, ES/EN, responsive.
+- [x] Sitio construido: inicio, servicios (+ páginas web y video con IA), casos (índice + 10 páginas), nosotros y contacto, 404, sitemap, robots, ES/EN, responsive.
 - [x] `npm test` (build + 9 pruebas) y `npm run lint` en verde.
 - [ ] Publicación en `mungi.lat` (pendiente: decidir cómo apuntar el dominio de Vercel a este proyecto).
 - [ ] Decisiones abiertas: ver `PRODUCT.md`.
